@@ -1,4 +1,5 @@
 import pandas as pd
+import numpy as np
 from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
 import matplotlib.pyplot as plt
@@ -61,3 +62,4 @@ plt.ylabel("PC2")
 plt.title("Projection des individus sur les 2 premières composantes principales")
 plt.grid(True)
 plt.show()
+
